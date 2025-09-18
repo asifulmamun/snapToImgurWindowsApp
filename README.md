@@ -58,4 +58,4 @@ Notes:
 - Clipboard not updating: ensure no clipboard manager is blocking updates.
 
 ### Credits
-- Imgur API — see apps page: `https://imgur.com/account/settings/apps`.
+- Imgur API — see apps page for api: `https://imgur.com/account/settings/apps`.
