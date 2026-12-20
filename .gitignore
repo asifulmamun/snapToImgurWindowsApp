@@ -3,3 +3,6 @@ data.txt
 dist
 build
 screenshot_uploader.spec
+
+# Claude local settings
+.claude/settings.local.json

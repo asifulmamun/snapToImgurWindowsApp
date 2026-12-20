@@ -2,6 +2,9 @@
 
 Small Windows utility to capture a selectable area of your screen and upload it to Imgur. The resulting image URL is copied to your clipboard automatically.
 
+- **Author:** Al Mamun ([asifulmamun](https://github.com/asifulmamun))
+- **Created:** 2025
+
 ### Requirements
 - Windows 10/11
 - Python 3.9+
@@ -33,6 +36,8 @@ python screenshot_uploader.py
 - Press `Ctrl + Alt + Space` to start selection.
 - Drag with the left mouse button to select an area. Release to finish.
 - The screenshot is uploaded to Imgur. The image URL is printed and copied to your clipboard, so you can paste it with `Ctrl + V`.
+- The app closes after one upload; start it again for the next screenshot.
+- Uploads are public and anonymous. Check what you selected before releasing the mouse.
 
 ### Demo
 Watch the demo video here: [YouTube Demo](https://www.youtube.com/watch?v=Xq0BwFFWOxQ)
@@ -59,3 +64,7 @@ Notes:
 
 ### Credits
 - Imgur API — see apps page for api: `https://imgur.com/account/settings/apps`.
+
+### AI / Agent docs
+- [AGENTS.md](AGENTS.md): agent guide and rules ([CLAUDE.md](CLAUDE.md) points to it)
+- [docs/index.md](docs/index.md): analysis, architecture, tasks and logs
